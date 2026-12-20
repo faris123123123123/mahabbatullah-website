@@ -7,7 +7,7 @@ import { Container } from '../ui/Container'
 export function Contact() {
   const instagram = socialMedia.find((s) => s.id === 'instagram')!
   return (
-    <section id="contact" aria-labelledby="contact-title" className="bg-forest py-14 text-ivory sm:py-24 lg:py-28">
+    <section id="contact" aria-labelledby="contact-title" className="bg-forest py-12 text-ivory sm:py-24 lg:py-28">
       <Container className="grid gap-8 sm:gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:gap-20">
         <div>
           <h2 id="contact-title" className="text-[2rem] sm:text-[2.6rem] lg:text-5xl">

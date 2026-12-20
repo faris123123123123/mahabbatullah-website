@@ -12,7 +12,7 @@ export function SectionHeading({ id, title, description, tone = 'light', classNa
   const dark = tone === 'dark'
   return (
     <div className={cn('max-w-2xl', className)}>
-      <h2 id={id} className={cn('text-[1.9rem] sm:text-4xl lg:text-[2.75rem]', dark ? 'text-ivory' : 'text-forest')}>
+      <h2 id={id} className={cn('text-[clamp(1.8rem,6.5vw,1.9rem)] sm:text-4xl lg:text-[2.75rem]', dark ? 'text-ivory' : 'text-forest')}>
         {title}
       </h2>
       {description ? (

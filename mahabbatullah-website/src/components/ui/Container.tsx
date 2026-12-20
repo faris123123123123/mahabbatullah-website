@@ -8,5 +8,5 @@ interface ContainerProps {
 }
 
 export function Container({ as: Tag = 'div', className, children }: ContainerProps) {
-  return <Tag className={cn('mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-10', className)}>{children}</Tag>
+  return <Tag className={cn('mx-auto w-full max-w-[1200px] px-4 min-[375px]:px-5 sm:px-8 lg:px-10', className)}>{children}</Tag>
 }

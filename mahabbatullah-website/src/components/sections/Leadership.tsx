@@ -5,7 +5,7 @@ import { SectionHeading } from '../ui/SectionHeading'
 
 export function Leadership() {
   return (
-    <section id="leadership" aria-labelledby="leadership-title" className="bg-forest py-14 text-ivory sm:py-24 lg:py-32">
+    <section id="leadership" aria-labelledby="leadership-title" className="bg-forest py-12 text-ivory sm:py-24 lg:py-32">
       <Container>
         <SectionHeading
           id="leadership-title"

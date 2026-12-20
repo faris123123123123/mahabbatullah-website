@@ -19,15 +19,9 @@ export const about = {
     'Kami menghubungkan empat dimensi hidup: mental, fisik, spiritual, dan sosial. Semuanya disampaikan dengan bahasa yang jernih, bernilai Islami, dan bersifat edukatif.',
   ],
   vision:
-    'Menjadi wadah pengembangan manusia yang berlandaskan kecintaan kepada Allah SWT dan mengharapkan rida-Nya, dengan membangun kehidupan yang seimbang, sehat, berilmu, berakhlak mulia, serta memberikan manfaat bagi sesama manusia.',
-  missions: [
-    'Menguatkan Nilai Spiritual: Menumbuhkan kecintaan kepada Allah SWT melalui peningkatan keimanan, pemahaman agama, ibadah, dan pembentukan akhlak mulia.',
-    'Mengembangkan Kesehatan Mental: Mendorong setiap individu untuk memiliki pikiran yang jernih, hati yang tenang, pengelolaan emosi yang baik, dan ketangguhan dalam menghadapi kehidupan.',
-    'Membangun Kesadaran Kesehatan Fisik: Mengedukasi masyarakat tentang pentingnya menjaga kesehatan tubuh melalui pola hidup sehat, kebiasaan positif, dan keseimbangan aktivitas sehari-hari.',
-    'Mempererat Hubungan Sosial: Membangun hubungan antarmanusia yang dilandasi kasih sayang, kepedulian, persaudaraan, saling menghormati, dan semangat berbagi manfaat.',
-    'Menyebarkan Ilmu dan Edukasi: Menyediakan informasi, pembelajaran, dan wawasan yang bermanfaat sebagai sarana meningkatkan kualitas kehidupan manusia berdasarkan nilai-nilai Islami.',
-    'Mendorong Kehidupan yang Bermanfaat: Mengajak setiap individu untuk mengembangkan potensi dirinya agar dapat memberikan kontribusi positif bagi keluarga, masyarakat, dan lingkungan sekitar.',
-  ],
+    'Menjadi wadah pengembangan manusia seutuhnya yang berlandaskan kecintaan kepada Allah SWT, keseimbangan hidup, dan kebermanfaatan bagi sesama.',
+  mission:
+    'Membangun manusia yang beriman dan berakhlak mulia, memiliki kesehatan mental dan fisik yang baik, serta mampu menjalin hubungan sosial yang harmonis. Melalui penyebaran ilmu, edukasi, dan pengembangan potensi diri berdasarkan nilai-nilai Islami, diharapkan setiap individu dapat menjalani kehidupan yang seimbang dan memberikan manfaat bagi sesama.',
 }
 
 export const philosophy = {

@@ -13,7 +13,7 @@ const icons: Record<string, ComponentType<{ size?: number; strokeWidth?: number;
 
 export function Approach() {
   return (
-    <section id="approach" aria-labelledby="approach-title" className="py-14 sm:py-24 lg:py-32">
+    <section id="approach" aria-labelledby="approach-title" className="py-12 sm:py-24 lg:py-32">
       <Container>
         <SectionHeading
           id="approach-title"
@@ -24,7 +24,7 @@ export function Approach() {
           {dimensions.map((d) => {
             const Icon = icons[d.icon]
             return (
-              <li key={d.id} className="group bg-white p-6 transition-colors duration-300 hover:bg-forest hover:text-ivory sm:p-8">
+              <li key={d.id} className="group bg-white p-5 transition-colors duration-300 hover:bg-forest hover:text-ivory sm:p-8">
                 <span className="inline-flex size-12 items-center justify-center rounded-full bg-sage-soft text-forest transition-colors duration-300 group-hover:bg-gold group-hover:text-forest-deep">
                   <Icon size={22} strokeWidth={1.6} aria-hidden={true} />
                 </span>

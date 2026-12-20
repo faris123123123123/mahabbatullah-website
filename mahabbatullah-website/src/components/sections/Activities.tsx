@@ -70,7 +70,7 @@ function VideoCard({ activity }: { activity: Activity }) {
 
 export function Activities() {
   return (
-    <section id="activities" aria-labelledby="activities-title" className="py-14 sm:py-24 lg:py-32">
+    <section id="activities" aria-labelledby="activities-title" className="py-12 sm:py-24 lg:py-32">
       <Container>
         <SectionHeading
           id="activities-title"

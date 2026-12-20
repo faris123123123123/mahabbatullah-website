@@ -38,16 +38,16 @@ export function Navbar() {
         'border-b border-forest/10 bg-white/95 backdrop-blur',
       )}
     >
-      <Container className="flex h-[4.5rem] items-center justify-between gap-6">
+      <Container className="flex h-[4.5rem] items-center justify-between gap-3 sm:gap-6">
         <a
           href="#home"
           onClick={() => setOpen(false)}
           className="flex items-center gap-2.5 leading-none text-forest transition-colors"
           aria-label={`${site.name}, ke beranda`}
         >
-          <img src="/images/logo-mahabbatullah.png" alt="" width="44" height="44" className="size-11 object-contain" />
-          <span className="flex flex-col">
-            <span className="font-display text-[1.35rem] font-medium">{site.shortName}</span>
+          <img src="/images/logo-mahabbatullah.png" alt="" width="44" height="44" className="size-10 shrink-0 object-contain sm:size-11" />
+          <span className="flex min-w-0 flex-col">
+            <span className="font-display text-[clamp(1.05rem,4vw,1.35rem)] font-medium">{site.shortName}</span>
             <span className="mt-1 text-[0.7rem] tracking-[0.18em] text-gold-deep">
               Wamardhotillah
             </span>

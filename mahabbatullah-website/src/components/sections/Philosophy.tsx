@@ -3,7 +3,7 @@ import { Container } from '../ui/Container'
 
 export function Philosophy() {
   return (
-    <section id="philosophy" aria-labelledby="philosophy-title" className="bg-sage-soft py-14 sm:py-24 lg:py-32">
+    <section id="philosophy" aria-labelledby="philosophy-title" className="bg-sage-soft py-12 sm:py-24 lg:py-32">
       <Container className="grid gap-10 sm:gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
         <div>
           <h2 id="philosophy-title" className="text-[2rem] text-forest sm:text-[2.6rem] lg:text-5xl">

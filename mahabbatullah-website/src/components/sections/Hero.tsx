@@ -10,7 +10,7 @@ export function Hero() {
           <p className="text-[0.95rem] text-gold-deep">Holistic Human Development</p>
           <h1
             id="hero-title"
-            className="mt-5 text-[clamp(2rem,8vw,2.35rem)] leading-[1.1] sm:text-[3.4rem] lg:text-[4.1rem]"
+            className="mt-5 text-[clamp(2rem,7vw,2.4rem)] leading-[1.1] sm:text-[clamp(2.4rem,5vw,3.4rem)] lg:text-[4.1rem]"
           >
             {hero.title}
           </h1>
