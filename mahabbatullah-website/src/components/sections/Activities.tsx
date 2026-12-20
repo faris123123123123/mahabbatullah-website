@@ -1,7 +1,72 @@
-import { activities } from '../../data/activities'
+import { useState } from 'react'
+import { Play } from 'lucide-react'
+import { activities, type Activity } from '../../data/activities'
+import { useYouTubeTitle } from '../../hooks/useYouTubeTitle'
 import { Container } from '../ui/Container'
 import { SectionHeading } from '../ui/SectionHeading'
-import { PlaceholderBadge } from '../ui/Placeholder'
+
+function VideoCard({ activity }: { activity: Activity }) {
+  const [playing, setPlaying] = useState(false)
+  const [thumbFailed, setThumbFailed] = useState(false)
+  const title = useYouTubeTitle(activity.videoId, activity.fallbackTitle)
+  const watchUrl = `https://www.youtube.com/watch?v=${activity.videoId}`
+
+  return (
+    <li>
+      <div className="relative aspect-video overflow-hidden bg-forest-deep">
+        {playing ? (
+          <iframe
+            className="absolute inset-0 size-full"
+            src={`https://www.youtube-nocookie.com/embed/${activity.videoId}?autoplay=1&rel=0`}
+            title={title}
+            allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen"
+            allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
+          />
+        ) : (
+          <button
+            type="button"
+            onClick={() => setPlaying(true)}
+            aria-label={`Putar video: ${title}`}
+            className="group absolute inset-0 size-full"
+          >
+            {!thumbFailed ? (
+              <img
+                src={`https://i.ytimg.com/vi/${activity.videoId}/hqdefault.jpg`}
+                alt=""
+                loading="lazy"
+                width={480}
+                height={360}
+                onError={() => setThumbFailed(true)}
+                className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            ) : null}
+            <span className="absolute inset-0 bg-forest-deep/35 transition-colors group-hover:bg-forest-deep/20" />
+            <span className="absolute left-1/2 top-1/2 inline-flex size-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-gold text-forest-deep transition-transform group-hover:scale-105">
+              <Play size={26} fill="currentColor" aria-hidden="true" className="ml-1" />
+            </span>
+          </button>
+        )}
+      </div>
+      <h3 className="mt-5 text-xl leading-snug text-forest sm:text-[1.35rem]">{title}</h3>
+      {activity.date || activity.location ? (
+        <p className="mt-1 text-sm text-charcoal/70">
+          {[activity.date, activity.location].filter(Boolean).join(' · ')}
+        </p>
+      ) : null}
+      {activity.description ? <p className="mt-2 text-charcoal/80">{activity.description}</p> : null}
+      <a
+        href={watchUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-3 inline-flex min-h-11 items-center text-[0.95rem] font-medium text-forest underline decoration-gold decoration-2 underline-offset-[6px] transition-colors hover:text-gold-deep"
+      >
+        Buka di YouTube
+        <span className="sr-only"> (tab baru)</span>
+      </a>
+    </li>
+  )
+}
 
 export function Activities() {
   return (
@@ -10,24 +75,13 @@ export function Activities() {
         <SectionHeading
           id="activities-title"
           title="Kegiatan dan rekam jejak"
-          description="Hanya kegiatan yang terdokumentasi dan disetujui untuk dipublikasikan yang akan tampil di sini."
+          description="Dokumentasi kegiatan dalam bentuk video. Tanggal, lokasi, dan keterangan lengkap akan ditambahkan setelah dikonfirmasi."
         />
-        <ol className="mt-14 border-t border-forest/20">
+        <ul className="mt-14 grid gap-x-8 gap-y-14 md:grid-cols-2">
           {activities.map((a) => (
-            <li
-              key={a.id}
-              className="grid gap-3 border-b border-forest/20 py-8 sm:grid-cols-[10rem_1fr_auto] sm:items-baseline sm:gap-8"
-            >
-              <p className="text-[0.95rem] text-charcoal/70">{a.date ?? 'Tanggal menyusul'}</p>
-              <div>
-                <h3 className="text-2xl text-forest">{a.title}</h3>
-                <p className="mt-2 max-w-xl text-charcoal/80">{a.description}</p>
-                {a.location ? <p className="mt-1 text-sm text-charcoal/70">{a.location}</p> : null}
-              </div>
-              {!a.verified ? <PlaceholderBadge /> : null}
-            </li>
+            <VideoCard key={a.id} activity={a} />
           ))}
-        </ol>
+        </ul>
       </Container>
     </section>
   )

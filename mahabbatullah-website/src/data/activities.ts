@@ -1,32 +1,18 @@
 export interface Activity {
   id: string
-  title: string
-  description: string
+  /** Judul cadangan. Judul asli diambil dari YouTube saat halaman dibuka. */
+  fallbackTitle: string
+  /** ID video YouTube (bagian setelah youtu.be/). */
+  videoId: string
+  description?: string
   date?: string
   location?: string
-  image?: string
-  source?: string
-  verified: boolean
 }
 
-// Tambahkan kegiatan yang sudah terdokumentasi, lalu set verified: true.
+// Tambahkan video baru di sini. Isi date/location bila sudah dikonfirmasi.
 export const activities: Activity[] = [
-  {
-    id: 'slot-1',
-    title: 'Kegiatan pertama',
-    description: 'Judul, tanggal, lokasi, dan dokumentasi akan ditambahkan setelah diverifikasi.',
-    verified: false,
-  },
-  {
-    id: 'slot-2',
-    title: 'Kegiatan kedua',
-    description: 'Judul, tanggal, lokasi, dan dokumentasi akan ditambahkan setelah diverifikasi.',
-    verified: false,
-  },
-  {
-    id: 'slot-3',
-    title: 'Kegiatan ketiga',
-    description: 'Judul, tanggal, lokasi, dan dokumentasi akan ditambahkan setelah diverifikasi.',
-    verified: false,
-  },
+  { id: 'kegiatan-1', fallbackTitle: 'Video kegiatan 1', videoId: 'm3LV9IPn3l8' },
+  { id: 'kegiatan-2', fallbackTitle: 'Video kegiatan 2', videoId: 'bPmO79IL4IA' },
+  { id: 'kegiatan-3', fallbackTitle: 'Video kegiatan 3', videoId: 'JoiJpDxHZRI' },
+  { id: 'kegiatan-4', fallbackTitle: 'Video kegiatan 4', videoId: 'SVECK3tKLJw' },
 ]

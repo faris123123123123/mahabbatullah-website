@@ -11,7 +11,7 @@ export function Leadership() {
           id="leadership-title"
           tone="dark"
           title="Orang di balik platform ini"
-          description="Profil ditampilkan setelah biografi, gelar, dan foto diverifikasi serta disetujui oleh yang bersangkutan."
+          description="Biografi dan gelar ditampilkan setelah diverifikasi serta disetujui oleh yang bersangkutan."
         />
         <ul className="mt-14 grid gap-10 md:grid-cols-2">
           {leadership.map((leader) => (
@@ -24,7 +24,7 @@ export function Leadership() {
                     loading="lazy"
                     width={400}
                     height={500}
-                    className="size-full object-cover"
+                    className="size-full object-cover object-top"
                   />
                 ) : (
                   <div className="flex size-full items-center justify-center text-sage/60" role="img" aria-label="Foto belum tersedia">
@@ -39,7 +39,7 @@ export function Leadership() {
                 {!leader.verified ? (
                   <p className="mt-4">
                     <span className="inline-flex items-center rounded-full border border-dashed border-gold/70 px-3 py-0.5 text-xs font-medium text-gold">
-                      Menunggu verifikasi
+                      Biografi menunggu verifikasi
                     </span>
                   </p>
                 ) : null}

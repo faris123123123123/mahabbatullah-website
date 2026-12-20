@@ -16,6 +16,7 @@ export const leadership: Leader[] = [
     id: 'dato-aidit',
     name: "Dato' Aidit Bin Ghazali",
     biography: 'Biografi resmi akan ditambahkan setelah diverifikasi dan disetujui.',
+    image: '/images/dato-aidit-bin-ghazali.webp',
     verified: false,
     references: [
       {
@@ -32,6 +33,7 @@ export const leadership: Leader[] = [
     id: 'hasan-abu-faris',
     name: 'Hasan Abu Faris',
     biography: 'Biografi resmi akan ditambahkan setelah diverifikasi dan disetujui.',
+    image: '/images/hasan-abu-faris.webp',
     verified: false,
     references: [
       { label: 'Instagram @hasanabufaris', url: 'https://www.instagram.com/hasanabufaris/' },
