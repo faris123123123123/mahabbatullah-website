@@ -9,17 +9,9 @@ import { cn } from '../../lib/cn'
 const ids = navigation.map((n) => n.id)
 
 export function Navbar() {
-  const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
   const active = useActiveSection(ids)
   const toggleRef = useRef<HTMLButtonElement>(null)
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24)
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
 
   useEffect(() => {
     if (!open) return
@@ -37,27 +29,26 @@ export function Navbar() {
     }
   }, [open])
 
-  const solid = scrolled || open
   const linkItems = navigation.filter((n) => n.id !== 'contact')
 
   return (
     <header
       className={cn(
         'fixed inset-x-0 top-0 z-50 transition-colors duration-300',
-        solid ? 'border-b border-forest/10 bg-ivory/95 backdrop-blur' : 'border-b border-transparent bg-transparent',
+        'border-b border-forest/10 bg-white/95 backdrop-blur',
       )}
     >
       <Container className="flex h-[4.5rem] items-center justify-between gap-6">
         <a
           href="#home"
           onClick={() => setOpen(false)}
-          className={cn('flex items-center gap-2.5 leading-none transition-colors', solid ? 'text-forest' : 'text-ivory')}
+          className="flex items-center gap-2.5 leading-none text-forest transition-colors"
           aria-label={`${site.name}, ke beranda`}
         >
           <img src="/images/logo-mahabbatullah.png" alt="" width="44" height="44" className="size-11 object-contain" />
           <span className="flex flex-col">
             <span className="font-display text-[1.35rem] font-medium">{site.shortName}</span>
-            <span className={cn('mt-1 text-[0.7rem] tracking-[0.18em]', solid ? 'text-gold-deep' : 'text-gold')}>
+            <span className="mt-1 text-[0.7rem] tracking-[0.18em] text-gold-deep">
               Wamardhotillah
             </span>
           </span>
@@ -72,10 +63,10 @@ export function Navbar() {
                   aria-current={active === item.id ? 'true' : undefined}
                   className={cn(
                     'relative py-2 text-[0.92rem] transition-colors',
-                    solid ? 'text-charcoal hover:text-forest' : 'text-ivory/85 hover:text-ivory',
+                    'text-charcoal hover:text-forest',
                     active === item.id &&
                       "after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:bg-gold after:content-['']",
-                    active === item.id && (solid ? 'text-forest' : 'text-ivory'),
+                    active === item.id && 'text-forest',
                   )}
                 >
                   {item.label}
@@ -90,7 +81,7 @@ export function Navbar() {
             href="#contact"
             className={cn(
               'hidden min-h-11 items-center rounded-full px-6 text-[0.92rem] font-medium transition-colors sm:inline-flex',
-              solid ? 'bg-forest text-ivory hover:bg-forest-deep' : 'bg-gold text-forest-deep hover:bg-[#d3b886]',
+              'bg-forest text-ivory hover:bg-forest-deep',
             )}
           >
             Hubungi Kami
@@ -100,7 +91,7 @@ export function Navbar() {
             type="button"
             className={cn(
               'inline-flex size-11 items-center justify-center rounded-full lg:hidden',
-              solid ? 'text-forest' : 'text-ivory',
+              'text-forest',
             )}
             aria-expanded={open}
             aria-controls="mobile-menu"
