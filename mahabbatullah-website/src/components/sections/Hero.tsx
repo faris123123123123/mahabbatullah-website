@@ -5,17 +5,17 @@ import { Container } from '../ui/Container'
 export function Hero() {
   return (
     <section id="home" aria-labelledby="hero-title" className="bg-white text-forest">
-      <Container className="grid items-center gap-12 pb-20 pt-32 sm:pt-36 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8 lg:pb-28 lg:pt-40">
+      <Container className="grid items-center gap-8 pb-16 pt-28 sm:gap-12 sm:pb-20 sm:pt-36 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8 lg:pb-28 lg:pt-40">
         <div>
           <p className="text-[0.95rem] text-gold-deep">Holistic Human Development</p>
           <h1
             id="hero-title"
-            className="mt-5 text-[2.35rem] leading-[1.08] sm:text-[3.4rem] lg:text-[4.1rem]"
+            className="mt-5 text-[clamp(2rem,8vw,2.35rem)] leading-[1.1] sm:text-[3.4rem] lg:text-[4.1rem]"
           >
             {hero.title}
           </h1>
           <p className="mt-7 max-w-xl text-[1.0625rem] text-charcoal/80 sm:text-lg">{hero.description}</p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row">
             <Button href="#approach" variant="gold">
               Kenali empat dimensi
             </Button>
@@ -24,7 +24,7 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <div className="mx-auto flex w-full max-w-[22rem] items-center justify-center lg:max-w-none">
+        <div className="mx-auto flex w-full max-w-[17rem] items-center justify-center sm:max-w-[22rem] lg:max-w-none">
           <img
             src="/images/logo-mahabbatullah.png"
             alt="Logo Mahabbatullah Wamardhotillah"

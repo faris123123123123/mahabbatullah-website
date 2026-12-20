@@ -14,7 +14,7 @@ export function Insights() {
           {insights.items.map((item) => {
             const link = socialMedia.find((s) => s.id === item.platform)!
             return (
-              <li key={item.id} className="flex flex-col bg-white p-8">
+              <li key={item.id} className="flex flex-col bg-white p-6 sm:p-8">
                 <span className="text-forest">
                   <SocialIcon platform={item.platform} size={26} />
                 </span>

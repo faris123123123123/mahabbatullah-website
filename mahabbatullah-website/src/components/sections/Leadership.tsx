@@ -16,7 +16,7 @@ export function Leadership() {
         <ul className="mt-14 grid gap-10 md:grid-cols-2">
           {leadership.map((leader) => (
             <li key={leader.id} className="grid gap-6 border-t border-gold/60 pt-8 sm:grid-cols-[10rem_1fr]">
-              <div className="aspect-[4/5] w-40 overflow-hidden bg-forest-deep sm:w-full">
+              <div className="mx-auto aspect-[4/5] w-40 overflow-hidden bg-forest-deep sm:mx-0 sm:w-full">
                 {leader.image ? (
                   <img
                     src={leader.image}
