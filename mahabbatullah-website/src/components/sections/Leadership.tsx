@@ -11,7 +11,7 @@ export function Leadership() {
           id="leadership-title"
           tone="dark"
           title="Orang di balik platform ini"
-          description="Biografi dan gelar ditampilkan setelah diverifikasi serta disetujui oleh yang bersangkutan."
+          description="Tokoh yang menjadi rujukan dan penggerak nilai Mahabbatullah Wamardhotillah."
         />
         <ul className="mt-14 grid gap-10 md:grid-cols-2">
           {leadership.map((leader) => (

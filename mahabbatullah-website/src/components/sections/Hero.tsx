@@ -26,7 +26,7 @@ export function Hero() {
           </div>
         </div>
         <div className="mx-auto w-full max-w-[26rem] text-ivory/90 lg:max-w-none">
-          <OctagramMark labelled className="h-auto w-full" />
+          <OctagramMark className="h-auto w-full" />
         </div>
       </Container>
     </section>

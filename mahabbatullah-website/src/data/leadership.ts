@@ -15,9 +15,10 @@ export const leadership: Leader[] = [
   {
     id: 'dato-aidit',
     name: "Dato' Aidit Bin Ghazali",
-    biography: 'Biografi resmi akan ditambahkan setelah diverifikasi dan disetujui.',
+    biography:
+      "Dato' Aidit bin Ghazali adalah seorang akademisi, ekonom Islam, penulis, serta tokoh dakwah dan kepemimpinan asal Malaysia yang lahir pada 8 Juli 1959 di Gombak Setia, Selangor, Malaysia.",
     image: '/images/dato-aidit-bin-ghazali.webp',
-    verified: false,
+    verified: true,
     references: [
       {
         label: 'Profil di Simply Islam',
@@ -32,9 +33,10 @@ export const leadership: Leader[] = [
   {
     id: 'hasan-abu-faris',
     name: 'Hasan Abu Faris',
-    biography: 'Biografi resmi akan ditambahkan setelah diverifikasi dan disetujui.',
+    biography:
+      'Hasan Abu Faris adalah seorang motivator, penulis buku, pengisi kajian keislaman—khususnya tema pranikah dan keluarga—sekaligus pegiat dakwah dan travel umrah yang berbasis di Bandung, Indonesia.',
     image: '/images/hasan-abu-faris.webp',
-    verified: false,
+    verified: true,
     references: [
       { label: 'Instagram @hasanabufaris', url: 'https://www.instagram.com/hasanabufaris/' },
     ],

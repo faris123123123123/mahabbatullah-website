@@ -51,12 +51,15 @@ export function Navbar() {
         <a
           href="#home"
           onClick={() => setOpen(false)}
-          className={cn('flex flex-col leading-none transition-colors', solid ? 'text-forest' : 'text-ivory')}
+          className={cn('flex items-center gap-2.5 leading-none transition-colors', solid ? 'text-forest' : 'text-ivory')}
           aria-label={`${site.name}, ke beranda`}
         >
-          <span className="font-display text-[1.35rem] font-medium">{site.shortName}</span>
-          <span className={cn('mt-1 text-[0.7rem] tracking-[0.18em]', solid ? 'text-gold-deep' : 'text-gold')}>
-            Wamardhotillah
+          <img src="/images/logo-mahabbatullah.png" alt="" width="44" height="44" className="size-11 object-contain" />
+          <span className="flex flex-col">
+            <span className="font-display text-[1.35rem] font-medium">{site.shortName}</span>
+            <span className={cn('mt-1 text-[0.7rem] tracking-[0.18em]', solid ? 'text-gold-deep' : 'text-gold')}>
+              Wamardhotillah
+            </span>
           </span>
         </a>
 

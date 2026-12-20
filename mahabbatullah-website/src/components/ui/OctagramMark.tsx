@@ -53,6 +53,16 @@ export function OctagramMark({ className, labelled = false }: OctagramProps) {
       </title>
       <circle cx={CENTER} cy={CENTER} r={R + 38} stroke="currentColor" strokeOpacity="0.18" />
       <circle cx={CENTER} cy={CENTER} r={R * 0.62} stroke="currentColor" strokeOpacity="0.18" />
+      {labelled ? null : (
+        <image
+          href="/images/logo-mahabbatullah.png"
+          x={CENTER - 78}
+          y={CENTER - 78}
+          width="156"
+          height="156"
+          preserveAspectRatio="xMidYMid meet"
+        />
+      )}
       <rect
         className="star-line"
         pathLength={1}

@@ -1,7 +1,6 @@
 import { about } from '../../data/content'
 import { Container } from '../ui/Container'
 import { SectionHeading } from '../ui/SectionHeading'
-import { PlaceholderBadge } from '../ui/Placeholder'
 
 export function About() {
   return (
@@ -21,9 +20,12 @@ export function About() {
             </div>
             <div className="grid gap-2 border-b border-forest/20 py-7 sm:grid-cols-[8rem_1fr] sm:gap-8">
               <dt className="font-display text-xl text-forest">Misi</dt>
-              <dd className="flex flex-wrap items-center gap-3 text-charcoal/75">
-                {about.missionPlaceholder}
-                <PlaceholderBadge />
+              <dd>
+                <ol className="grid list-decimal gap-3 pl-5 text-charcoal/90 marker:text-gold-deep">
+                  {about.missions.map((mission) => (
+                    <li key={mission}>{mission}</li>
+                  ))}
+                </ol>
               </dd>
             </div>
           </dl>
