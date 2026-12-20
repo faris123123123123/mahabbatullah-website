@@ -5,7 +5,7 @@ import { SectionHeading } from '../ui/SectionHeading'
 
 export function Leadership() {
   return (
-    <section id="leadership" aria-labelledby="leadership-title" className="bg-forest py-16 text-ivory sm:py-24 lg:py-32">
+    <section id="leadership" aria-labelledby="leadership-title" className="bg-forest py-14 text-ivory sm:py-24 lg:py-32">
       <Container>
         <SectionHeading
           id="leadership-title"
@@ -13,10 +13,10 @@ export function Leadership() {
           title="Orang di balik platform ini"
           description="Tokoh yang menjadi rujukan dan penggerak nilai Mahabbatullah Wamardhotillah."
         />
-        <ul className="mt-14 grid gap-10 md:grid-cols-2">
+        <ul className="mt-10 grid gap-10 sm:mt-14 md:grid-cols-2">
           {leadership.map((leader) => (
-            <li key={leader.id} className="grid gap-6 border-t border-gold/60 pt-8 sm:grid-cols-[10rem_1fr]">
-              <div className="mx-auto aspect-[4/5] w-40 overflow-hidden bg-forest-deep sm:mx-0 sm:w-full">
+            <li key={leader.id} className="grid gap-5 border-t border-gold/60 pt-7 sm:gap-6 sm:pt-8 lg:grid-cols-[10rem_1fr]">
+              <div className="mx-auto aspect-[4/5] w-full max-w-[16rem] overflow-hidden bg-forest-deep lg:mx-0 lg:w-40 lg:max-w-none">
                 {leader.image ? (
                   <img
                     src={leader.image}

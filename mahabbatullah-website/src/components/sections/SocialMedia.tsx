@@ -6,8 +6,8 @@ import { SocialIcon } from '../ui/SocialIcon'
 
 export function SocialMedia() {
   return (
-    <section id="social" aria-labelledby="social-title" className="py-16 sm:py-24 lg:py-32">
-      <Container className="grid min-w-0 gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+    <section id="social" aria-labelledby="social-title" className="py-14 sm:py-24 lg:py-32">
+      <Container className="grid min-w-0 gap-10 sm:gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <SectionHeading
           id="social-title"
           title="Ikuti perjalanan kami"

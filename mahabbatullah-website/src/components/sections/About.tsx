@@ -4,7 +4,7 @@ import { SectionHeading } from '../ui/SectionHeading'
 
 export function About() {
   return (
-    <section id="about" aria-labelledby="about-title" className="py-16 sm:py-24 lg:py-32">
+    <section id="about" aria-labelledby="about-title" className="py-14 sm:py-24 lg:py-32">
       <Container className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         <SectionHeading id="about-title" title={about.title} />
         <div>
@@ -13,7 +13,7 @@ export function About() {
               <p key={p}>{p}</p>
             ))}
           </div>
-          <dl className="mt-12 grid gap-0 border-t border-forest/20">
+          <dl className="mt-10 grid gap-0 border-t border-forest/20 sm:mt-12">
             <div className="grid gap-2 border-b border-forest/20 py-7 sm:grid-cols-[8rem_1fr] sm:gap-8">
               <dt className="font-display text-xl text-forest">Visi</dt>
               <dd className="max-w-[34rem]">{about.vision}</dd>

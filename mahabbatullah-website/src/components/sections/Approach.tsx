@@ -13,18 +13,18 @@ const icons: Record<string, ComponentType<{ size?: number; strokeWidth?: number;
 
 export function Approach() {
   return (
-    <section id="approach" aria-labelledby="approach-title" className="py-16 sm:py-24 lg:py-32">
+    <section id="approach" aria-labelledby="approach-title" className="py-14 sm:py-24 lg:py-32">
       <Container>
         <SectionHeading
           id="approach-title"
           title="Empat dimensi, satu perjalanan"
           description="Setiap dimensi punya perannya sendiri. Kekuatan pendekatan ini ada pada cara keempatnya saling menopang."
         />
-        <ul className="mt-14 grid gap-px overflow-hidden border border-forest/15 bg-forest/15 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid gap-px overflow-hidden border border-forest/15 bg-forest/15 sm:mt-14 sm:grid-cols-2 lg:grid-cols-4">
           {dimensions.map((d) => {
             const Icon = icons[d.icon]
             return (
-              <li key={d.id} className="group bg-white p-8 transition-colors duration-300 hover:bg-forest hover:text-ivory">
+              <li key={d.id} className="group bg-white p-6 transition-colors duration-300 hover:bg-forest hover:text-ivory sm:p-8">
                 <span className="inline-flex size-12 items-center justify-center rounded-full bg-sage-soft text-forest transition-colors duration-300 group-hover:bg-gold group-hover:text-forest-deep">
                   <Icon size={22} strokeWidth={1.6} aria-hidden={true} />
                 </span>
@@ -36,7 +36,7 @@ export function Approach() {
             )
           })}
         </ul>
-        <p className="mt-8 max-w-2xl border-l-2 border-gold pl-5 text-[0.95rem] text-charcoal/75">{approachNote}</p>
+        <p className="mt-6 max-w-2xl border-l-2 border-gold pl-5 text-[0.95rem] text-charcoal/75 sm:mt-8">{approachNote}</p>
       </Container>
     </section>
   )

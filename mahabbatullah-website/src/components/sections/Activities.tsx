@@ -70,14 +70,14 @@ function VideoCard({ activity }: { activity: Activity }) {
 
 export function Activities() {
   return (
-    <section id="activities" aria-labelledby="activities-title" className="py-16 sm:py-24 lg:py-32">
+    <section id="activities" aria-labelledby="activities-title" className="py-14 sm:py-24 lg:py-32">
       <Container>
         <SectionHeading
           id="activities-title"
           title="Kegiatan dan rekam jejak"
           description="Dokumentasi kegiatan dalam bentuk video. Tanggal, lokasi, dan keterangan lengkap akan ditambahkan setelah dikonfirmasi."
         />
-        <ul className="mt-14 grid gap-x-8 gap-y-14 md:grid-cols-2">
+        <ul className="mt-10 grid gap-x-8 gap-y-12 sm:mt-14 sm:gap-y-14 md:grid-cols-2">
           {activities.map((a) => (
             <VideoCard key={a.id} activity={a} />
           ))}
